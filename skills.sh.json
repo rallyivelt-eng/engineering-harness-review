@@ -1,0 +1,26 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "PRD 首审与复评",
+      "description": "首轮给出研发就绪评分、逐项扣分依据、业务链路和验收覆盖，并集中列出可按编号回复的问题。新版复评逐条核对负责人答复、修订规则和验收证据。评分需同时安装 engineering-playbook。",
+      "skills": ["requirements-review"]
+    },
+    {
+      "title": "评分与评审编排",
+      "description": "把 PRD、接口策略和验收表组织成同一份报告，校验材料快照、引文和分数，再给出就绪结论、材料覆盖及阻断依据。GitHub 仓库的 README 提供安装组合和调用示例。",
+      "skills": ["engineering-playbook"]
+    },
+    {
+      "title": "跨文档核对",
+      "description": "核对 PRD、设计、接口和验收材料之间的规则与版本，指出同一场景会得出不同结果的位置，并给出可复查的原文依据。",
+      "skills": ["documentation-review"]
+    },
+    {
+      "title": "任务交接",
+      "description": "接续暂停的工程任务或已有评审，确认当前候选、适用测试回执、未决决定和下一步。跨会话回复可沿用报告 ID 和原问题编号。",
+      "skills": ["engineering-handoff"]
+    }
+  ]
+}
