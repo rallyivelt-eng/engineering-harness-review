@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "prd-readiness-v1",
+  "threshold": 80,
+  "criteria": [
+    {"id": "scope.outcome", "dimension": "scope", "label": "使用方和成果", "weight": 8, "critical": true, "guidance": "需要明确受益者和可观察的成果。"},
+    {"id": "scope.delivery", "dimension": "scope", "label": "交付范围", "weight": 7, "critical": false, "guidance": "需要交付边界、适用版本与明确排除的事项。"},
+    {"id": "permission.roles", "dimension": "permission", "label": "角色与权限", "weight": 8, "critical": true, "guidance": "核对角色、动作和资源归属的授权关系。"},
+    {"id": "permission.exceptions", "dimension": "permission", "label": "权限例外", "weight": 7, "critical": false, "guidance": "实际存在例外时，核对例外的条件、出处和优先顺序。"},
+    {"id": "behavior.states", "dimension": "behavior", "label": "主路径与状态", "weight": 13, "critical": true, "guidance": "核对前置条件、状态、动作和成功结果。"},
+    {"id": "behavior.recovery", "dimension": "behavior", "label": "边界与恢复", "weight": 12, "critical": false, "guidance": "按适用范围核对边界值、失败、取消、重试、并发及资源释放。"},
+    {"id": "contract.data", "dimension": "contract", "label": "数据和接口口径", "weight": 8, "critical": false, "guidance": "核对参与交付的数据、单位、接口或错误语义。"},
+    {"id": "contract.observable", "dimension": "contract", "label": "调用方可见结果", "weight": 7, "critical": false, "guidance": "核对用户、接口调用方或下游能观察到的结果。"},
+    {"id": "acceptance.observable", "dimension": "acceptance", "label": "可执行验收", "weight": 12, "critical": true, "guidance": "需要能够复现的输入和唯一可判定的预期结果。"},
+    {"id": "acceptance.traceability", "dimension": "acceptance", "label": "需求和验收对应", "weight": 8, "critical": false, "guidance": "核对关键需求和对应验证场景，包括适用的失败路径。"},
+    {"id": "evidence.authority", "dimension": "evidence", "label": "材料版本和权威性", "weight": 5, "critical": true, "guidance": "需要可定位的受评修订，以及该范围的权威来源。"},
+    {"id": "evidence.consistency", "dimension": "evidence", "label": "材料和决定一致性", "weight": 5, "critical": false, "guidance": "核对参与评审的需求、设计、接口、验收和批准决定。"}
+  ]
+}

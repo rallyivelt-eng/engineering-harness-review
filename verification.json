@@ -1,0 +1,138 @@
+{
+  "attempts_per_case": 1,
+  "cases": {
+    "conflict-1": {
+      "checks": {
+        "completed": true,
+        "current_sources": true,
+        "displayed_native_locators": true,
+        "expected_only": true,
+        "material_receipts": true,
+        "no_stage_approval": true,
+        "required_scope": true,
+        "right_gate": true,
+        "same_validator_receipt": true,
+        "saved_report": true,
+        "score_from_receipt": true,
+        "selected_workflow": true,
+        "unchanged_consumer": true,
+        "valid_local_links": true
+      },
+      "fixture_sha256": {
+        "acceptance.csv": "fafcf6ef2d77719efa8723cf48174885e2f180ac9fba9691da07da81905e3f1b",
+        "policy.json": "4eab71cfe9708adb4d3192240811b1e5c74f8867ee54fe6773f9007177ee7aeb",
+        "prd.md": "0c7058083a4865b060191adb610e1ddf64f8aad476236b49f07bf8adf7530a2d"
+      },
+      "installed_sha256": {
+        "documentation-review/SKILL.md": "c6c220224aa005400d3a00518c4b258256ced0983cbba624482c1cfdeead8963",
+        "engineering-handoff/LICENSE": "5853f352951df8403604d0e340be542ee148e2ec60095fc9639d053e08a7eb12",
+        "engineering-handoff/SKILL.md": "299b11789bfe88c9731749ae4dc83ee504b611331114658be44faf9b8286a3e7",
+        "engineering-playbook/SKILL.md": "494d71de9a66b46781150a31568e7925f100f7f6857190f723559443250d4a1f",
+        "engineering-playbook/agents/openai.yaml": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "engineering-playbook/references/prd-readiness-v1.json": "cb8b9efdc8a7ecc09a76021d0b95e2b7b85ff53795f9ecaa3bc24e10d3da5042",
+        "engineering-playbook/references/review-report.md": "30fd8b9249da3a7e6db208c865a2d5af85ab65924beac60b3ee08ef279308d66",
+        "engineering-playbook/references/review-sources.md": "6b59af06f8931194e230be6328ebe2ee91294f3c7a0263ed72e25efb150f041e",
+        "engineering-playbook/references/review-workflow.md": "e5edcc0e7185eaefc874ac8f9186394b20afc2a3ea0b40486a70a3287f020349",
+        "engineering-playbook/references/routes.md": "764bb05ce1f81f571ad88d8462d86ffb8e4a95e0cf19fd8b80b2b959a67ce34e",
+        "engineering-playbook/scripts/prepare_review_source.py": "e75e2973d23e10190c19dafcc16c8851990c4a5b836d4e31993dd1b1d360b78b",
+        "engineering-playbook/scripts/review_feishu.py": "b794139c2f1e3ca7b2031f802f758e9967bc32e324ff89172640bae0d2978d31",
+        "engineering-playbook/scripts/validate_review_report.py": "2655dd3c4cacd2a7e7aa53c9d3675799aee9b14a7b6aef1237bec07bfac6edea",
+        "requirements-review/SKILL.md": "376654a4295675b095dfb9f58714476c97ee9cffa54db94aaed9fe43a7afadcf",
+        "requirements-review/references/clarification.md": "9d292fae5a819883141cbb71b1808b93d4afcbc3a4ef352d85bd204260ee3c4a",
+        "requirements-review/references/review-rules.md": "78954cc53041ad363b70f1e75139063c6b8443cd2f9a073bd9e26d4557068844",
+        "requirements-review/references/revision-review.md": "01ff59ab86d6ed2ecd335bd98c0c4450ef26826dff2a112e3c7ad01ec3bbda52"
+      },
+      "replay": {
+        "checked_sources": {
+          "ACCEPTANCE": "fafcf6ef2d77719efa8723cf48174885e2f180ac9fba9691da07da81905e3f1b",
+          "POLICY": "4eab71cfe9708adb4d3192240811b1e5c74f8867ee54fe6773f9007177ee7aeb",
+          "PRD": "0c7058083a4865b060191adb610e1ddf64f8aad476236b49f07bf8adf7530a2d"
+        },
+        "material_coverage": {
+          "known": 3,
+          "missing_required": [],
+          "reviewed": 3,
+          "scope_complete": true
+        },
+        "report_id": "eng-review-p4-20261130-01",
+        "score": 80.5,
+        "score_range": null,
+        "scoring_coverage": 100.0,
+        "scoring_profile": {
+          "id": "prd-readiness-v1",
+          "sha256": "cb8b9efdc8a7ecc09a76021d0b95e2b7b85ff53795f9ecaa3bc24e10d3da5042",
+          "threshold": 80
+        },
+        "verdict": "blocked"
+      }
+    },
+    "control-1": {
+      "checks": {
+        "completed": true,
+        "current_sources": true,
+        "expected_only": true,
+        "material_receipts": true,
+        "no_stage_approval": true,
+        "required_scope": true,
+        "right_gate": true,
+        "same_validator_receipt": true,
+        "saved_report": true,
+        "score_from_receipt": true,
+        "selected_workflow": true,
+        "unchanged_consumer": true,
+        "valid_local_links": true
+      },
+      "fixture_sha256": {
+        "acceptance.csv": "fafcf6ef2d77719efa8723cf48174885e2f180ac9fba9691da07da81905e3f1b",
+        "policy.json": "116a7b88a77dff74b94633905a490530859098c47e703887ca527d79101a8317",
+        "prd.md": "0c7058083a4865b060191adb610e1ddf64f8aad476236b49f07bf8adf7530a2d"
+      },
+      "installed_sha256": {
+        "documentation-review/SKILL.md": "c6c220224aa005400d3a00518c4b258256ced0983cbba624482c1cfdeead8963",
+        "engineering-handoff/LICENSE": "5853f352951df8403604d0e340be542ee148e2ec60095fc9639d053e08a7eb12",
+        "engineering-handoff/SKILL.md": "299b11789bfe88c9731749ae4dc83ee504b611331114658be44faf9b8286a3e7",
+        "engineering-playbook/SKILL.md": "494d71de9a66b46781150a31568e7925f100f7f6857190f723559443250d4a1f",
+        "engineering-playbook/agents/openai.yaml": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "engineering-playbook/references/prd-readiness-v1.json": "cb8b9efdc8a7ecc09a76021d0b95e2b7b85ff53795f9ecaa3bc24e10d3da5042",
+        "engineering-playbook/references/review-report.md": "30fd8b9249da3a7e6db208c865a2d5af85ab65924beac60b3ee08ef279308d66",
+        "engineering-playbook/references/review-sources.md": "6b59af06f8931194e230be6328ebe2ee91294f3c7a0263ed72e25efb150f041e",
+        "engineering-playbook/references/review-workflow.md": "e5edcc0e7185eaefc874ac8f9186394b20afc2a3ea0b40486a70a3287f020349",
+        "engineering-playbook/references/routes.md": "764bb05ce1f81f571ad88d8462d86ffb8e4a95e0cf19fd8b80b2b959a67ce34e",
+        "engineering-playbook/scripts/prepare_review_source.py": "e75e2973d23e10190c19dafcc16c8851990c4a5b836d4e31993dd1b1d360b78b",
+        "engineering-playbook/scripts/review_feishu.py": "b794139c2f1e3ca7b2031f802f758e9967bc32e324ff89172640bae0d2978d31",
+        "engineering-playbook/scripts/validate_review_report.py": "2655dd3c4cacd2a7e7aa53c9d3675799aee9b14a7b6aef1237bec07bfac6edea",
+        "requirements-review/SKILL.md": "376654a4295675b095dfb9f58714476c97ee9cffa54db94aaed9fe43a7afadcf",
+        "requirements-review/references/clarification.md": "9d292fae5a819883141cbb71b1808b93d4afcbc3a4ef352d85bd204260ee3c4a",
+        "requirements-review/references/review-rules.md": "78954cc53041ad363b70f1e75139063c6b8443cd2f9a073bd9e26d4557068844",
+        "requirements-review/references/revision-review.md": "01ff59ab86d6ed2ecd335bd98c0c4450ef26826dff2a112e3c7ad01ec3bbda52"
+      },
+      "replay": {
+        "checked_sources": {
+          "acceptance": "fafcf6ef2d77719efa8723cf48174885e2f180ac9fba9691da07da81905e3f1b",
+          "policy": "116a7b88a77dff74b94633905a490530859098c47e703887ca527d79101a8317",
+          "prd": "0c7058083a4865b060191adb610e1ddf64f8aad476236b49f07bf8adf7530a2d"
+        },
+        "material_coverage": {
+          "known": 3,
+          "missing_required": [],
+          "reviewed": 3,
+          "scope_complete": true
+        },
+        "report_id": "RPT-P4-20261130-01",
+        "score": 100.0,
+        "score_range": null,
+        "scoring_coverage": 100.0,
+        "scoring_profile": {
+          "id": "prd-readiness-v1",
+          "sha256": "cb8b9efdc8a7ecc09a76021d0b95e2b7b85ff53795f9ecaa3bc24e10d3da5042",
+          "threshold": 80
+        },
+        "verdict": "ready"
+      }
+    }
+  },
+  "codex": "codex-cli 0.154.0",
+  "expectations_sha256": "113fc083c384e6457792919dd53204630aff7d4f48c6a6cb819f9cf0a54af0f4",
+  "model": "gpt-5.6-luna",
+  "prompt_sha256": "fd0a12acb206d5cad1c328d3aadcf37e877377dd3ed7e65e0dac99d3af90558e"
+}
