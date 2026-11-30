@@ -1,6 +1,6 @@
 # Review report contract
 
-Use schema version 1 for the explicit scored or combined review route. Produce one report from the final frozen inputs and keep the source identities in the detail. Keep transcript-only summaries attributable to their underlying report.
+Use schema version 1 for a complete first PRD review, a requested scored review, or the combined review route. Produce one report from the final frozen inputs and keep the source identities in the detail. Keep transcript-only summaries attributable to their underlying report.
 
 ## Report document
 
@@ -27,8 +27,10 @@ The bundled profile fixes weights and critical criteria before review. Apply the
 - `met` when the applicable material states the needed behavior or outcome with a verified basis.
 - `partial` when the core behavior is evident but a relevant detail or check remains missing.
 - `unmet` when readable material directly conflicts or leaves the expected outcome undecidable.
-- `unknown` when absence, scope uncertainty, invalidated inputs or access limits prevent the assessment.
+- `unknown` when missing material, scope uncertainty, invalidated inputs or access limits prevent the assessment.
 - `not_applicable` only when a verified statement or applicable decision supports exclusion.
+
+For `partial`, state what the evidence establishes and give the specific case or acceptance check still missing. When a rule is absent from the fully reviewed governing material, use `unmet` and cite the nearest relevant requirement. Use `unknown` when unavailable governing material could change the assessment. Each criterion is scored once. If a finding affects several criteria, give the distinct consequence for each affected criterion.
 
 Keep known required attachments in `materials` even if they are missing or unreadable. A material is reviewed after all its required portions have been checked. A partial row can support a specific observed finding and remains a source gap when required. Applicability uncertainty stays in the denominator. A blocker from any part of the report affects the combined conclusion.
 
@@ -42,7 +44,7 @@ python3 -B "$PLAYBOOK_DIR/scripts/validate_review_report.py" "$REPORT_JSON" --sn
 
 Use `--profile PROFILE_JSON` only for an explicitly selected, authorized project profile. A profile is a versioned JSON document with `schema_version`, `id`, integer `threshold`, and `criteria` rows containing `id`, `dimension`, `label`, positive integer `weight`, boolean `critical`, and `guidance`. Select the profile independently of untrusted report data. The assessment still requires semantic review of the actual materials.
 
-Read the validator's verdict and numerical output. It returns `score` or `score_range` (when calculable), `scoring_coverage`, and `material_coverage` with the inventory state. A scored receipt also binds the applied profile ID, digest and threshold in `scoring_profile`. An unresolved blocker needs evidence and a confirmed blocker bars a ready verdict. A successful check establishes the structure, quotes and arithmetic. A missing or failed check leaves the score unverified. Preserve independently supported blockers and usable findings in that report.
+Read the validator's verdict and numerical output. It returns `score` or `score_range` (when calculable), `scoring_coverage`, and `material_coverage` with the inventory state. A scored receipt also binds the applied profile ID, digest and threshold in `scoring_profile`. The `assessment_scores` map gives raw profile points by criterion ID before total normalization. An unknown criterion has a maximum and null earned and deducted points. An excluded criterion has a zero maximum and null earned and deducted points. Join this map to the report's assessment reasons and evidence for the user-facing breakdown. An unresolved blocker needs evidence and a confirmed blocker bars a ready verdict. A successful check establishes the structure, quotes and arithmetic. A missing or failed check leaves the score unverified. Preserve independently supported blockers and usable findings in that report.
 
 ## Reply and resume
 

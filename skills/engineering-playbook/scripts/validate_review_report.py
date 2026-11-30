@@ -254,7 +254,8 @@ def assess(report, profile_path, snapshots):
     if "profile_id" not in report:
         raise ValueError("report.profile_id must select a profile or be null")
     profile_id = report["profile_id"]
-    score = {"score": None, "score_range": None, "scoring_coverage": None, "scoring_profile": None}
+    score = {"score": None, "score_range": None, "scoring_coverage": None, "scoring_profile": None,
+             "assessment_scores": {}}
     if profile_id is None:
         if assessments:
             raise ValueError("an unscored report cannot include assessments")
@@ -279,17 +280,19 @@ def assess(report, profile_path, snapshots):
         validate_evidence(item.get("evidence"), snapshots, name, required=status != "unknown")
         criterion = criteria[identifier]
         weight = criterion["weight"]
+        points = {"max_points": weight, "earned_points": None, "deducted_points": None}
+        score["assessment_scores"][identifier] = points
         if status == "not_applicable":
+            points["max_points"] = 0
             continue
         total += weight
         if status == "unknown":
             critical_unknown = critical_unknown or criterion["critical"]
             continue
         judged += weight
-        if status == "met":
-            earned += weight
-        elif status == "partial":
-            earned += Fraction(weight, 2)
+        awarded = weight * {"met": 1, "partial": Fraction(1, 2), "unmet": 0}[status]
+        earned += awarded
+        points.update(earned_points=float(awarded), deducted_points=float(weight - awarded))
 
     if not total:
         return "not_applicable", score

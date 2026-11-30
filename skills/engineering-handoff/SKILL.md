@@ -1,12 +1,14 @@
 ---
 name: engineering-handoff
-description: Reconstruct the current state of a paused engineering task from repository changes, review reports, decisions, and verification evidence. Use when asked to resume work or a review, take up numbered review replies, check what is ready, or determine whether existing results apply to the current candidate.
+description: Use when asked to resume paused engineering work, check implementation progress or applicable test evidence, or carry forward numbered replies from an existing review.
 license: MIT
 ---
 
 # Engineering Handoff
 
 Produce a handoff that lets the next person continue the task and audit its evidence. Use the available materials and read-only project checks by default. A review report is optional.
+
+When the request asks to assess a PRD's content, use an available PRD review Skill (`requirements-review`, or `reviewing-prds` for a Feishu PRD) for the document findings and score. Add the handoff when the request also asks about implementation progress, evidence or resuming work.
 
 ## Establish the current state
 
